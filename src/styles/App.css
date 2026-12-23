@@ -1,0 +1,30 @@
+
+.home-content {
+  text-align: center;
+  padding: 100px 20px;
+  min-height: 350px;
+}
+
+.home-content h1 {
+  color: #fc8019;
+  font-size: 38px;
+}
+
+.home-content p {
+  font-size: 18px;
+  color: #555;
+}
+
+.home-content button {
+  background-color: #fc8019;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.home-content button:hover {
+  background-color: #e56d0c;
+}

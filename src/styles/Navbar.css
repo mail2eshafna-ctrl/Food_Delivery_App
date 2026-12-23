@@ -1,0 +1,140 @@
+
+.navbar {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.logo span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #e85d04;
+}
+
+/* Center Navigation */
+.nav-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+  list-style: none;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+}
+
+/* Right Navigation */
+.nav-right {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation Links */
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #e85d04;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .navbar {
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .logo {
+    flex: 0 0 100%;
+    justify-content: center;
+  }
+
+  .nav-links,
+  .nav-right {
+    flex: 0 0 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  cursor: pointer;
+  position: relative;
+  z-index: 10000;
+  pointer-events: auto;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.logo span {
+  font-size: 25px;
+  font-weight: bold;
+  color: #e85d04;
+}
+.profile-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.profile-nav-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fff0e3;
+  color: #e85d04;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  border: 2px solid #e85d04;
+}
+
+.profile-nav-link:hover .profile-nav-icon {
+  background: #e85d04;
+  color: white;
+}
